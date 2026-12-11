@@ -48,7 +48,7 @@ O Tailwind CSS foi utilizado para estilização da interface e construção de u
 
 1. **Clone o repositório**
 
-git clone https://github.com/andrenanni/todo-list.git
+git clone https://github.com/andrenanni/masonry-gallery.git
 
 2. **Acesse a pasta do projeto**
 
